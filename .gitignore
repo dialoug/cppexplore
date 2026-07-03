@@ -1,0 +1,40 @@
+# ---- CMake 构建目录 ----
+build/
+cmake-build-*/
+
+# ---- CMake 生成的文件 ----
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+CMakeUserPresets.json
+
+# ---- 编译产物 ----
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.exp
+
+# ---- Visual Studio / MSVC ----
+*.vcxproj*
+*.sln
+*.dir/
+Debug/
+Release/
+x64/
+.vs/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
